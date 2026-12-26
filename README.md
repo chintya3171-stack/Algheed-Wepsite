@@ -1,6 +1,6 @@
-# ALGHAID — A World That Started With You
+# ALGHEED — A World That Started With You
 
-A responsive bilingual (English/Arabic) romantic microsite made for Alghaid.
+A responsive bilingual (English/Arabic) romantic microsite made for Algheed.
 
 ## Open locally
 Open `index.html` in a browser. For best results, use a local static server from this folder:
@@ -29,5 +29,5 @@ The bundled MP3 is approximately 4 minutes and 52 seconds long. Make sure you ha
 - `index.html` — page structure and bilingual story/letter
 - `styles.css` — responsive cinematic design
 - `script.js` — language switch, reveal effects, native audio controls, and day counter
-- `alghaid-portrait.jpeg` — supplied portrait
+- `algheed-portrait.jpeg` — supplied portrait
 - `Sweet.mp3` — bundled audio file
